@@ -1,3 +1,3 @@
 # repositories whose release wheels are listed in the index
 sebula/jacket-torch
-sebula/jacket-mlx
+sebula/mlx-jacket
